@@ -1,0 +1,405 @@
+
+.search-property {
+    width: 30rem !important;
+    margin: 12px 0 !important;
+    border-radius: 12px !important;
+    margin-left: 2rem !important;
+    background-color: white !important;
+
+    .MuiInputBase-root {
+        height: 2.8rem !important;
+        overflow: hidden;
+        border-radius: 12px !important;
+    }
+}
+
+.save-text {
+    text-decoration: underline !important;
+    margin-left: 1rem !important;
+    font-size: 13px !important;
+    margin-top: 17px !important;
+    color: rgb(81, 80, 80) !important;
+}
+
+.top-search-bar {
+    display: flex !important;
+    align-items: center !important;
+    background-color: #f3eded !important;
+    width: 79rem;
+    border: 0.2px solid lightgray;
+
+    .search-btn {
+        width: 8rem;
+        text-transform: none;
+        border-radius: 14px !important;
+        height: 2.5rem !important;
+    }
+}
+
+/* LEFT SIDEBAR - STICKY */
+
+.secound-page {
+    display: flex !important;
+    align-items: flex-start !important;
+}
+
+.filter-main {
+    background-color: white !important;
+    width: 22rem;
+    height: 25rem;
+    position: sticky !important;
+    top: 12px !important;
+    align-self: flex-start !important;
+    margin-top: 12px !important;
+    overflow-y: auto !important;
+    flex-shrink: 0;
+}
+
+.radio-sidebar {
+    display: flex !important;
+    flex-direction: row !important;
+    font-size: 9px !important;
+
+    .MuiTypography-root {
+        font-size: 11px;
+    }
+
+    .PrivateSwitchBase-root {
+        font-size: 11px !important;
+    }
+}
+
+.filter-tab {
+    .MuiButtonBase-root {
+        width: 11rem !important;
+        text-transform: none !important;
+        color: green !important;
+        box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3) !important;
+
+        &:hover {
+            box-shadow: 0 4px 4px rgba(0, 0, 0, 0.5) !important;
+        }
+    }
+
+    .MuiTabs-indicator {
+        background-color: green !important;
+    }
+}
+
+.bhk-type {
+    font-size: 14px !important;
+    margin-top: 1.5rem !important;
+}
+
+.bhk-button {
+    background-color: #dddcdc !important;
+    color: black !important;
+}
+
+.btn-group {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 4px !important;
+    margin: 3px;
+}
+
+.chk-box {
+    margin: 1px !important;
+
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.slide-label {
+    display: flex !important;
+    gap: 6px !important;
+}
+
+.price-label {
+    font-size: 14px !important;
+    display: flex !important;
+    gap: 4px !important;
+    margin-left: 12px !important;
+}
+
+.range {
+    width: 20rem !important;
+    margin-left: 9px;
+    color: green !important;
+
+    .MuiSlider-root {
+        height: 2px !important;
+        font-size: 12px !important;
+    }
+}
+
+.chk-boxs {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 12px;
+}
+
+.property-tp {
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.park {
+    display: flex !important;
+    flex-direction: row !important;
+    font-size: 12px !important;
+
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.slide-label {
+    margin-top: 12px;
+    font-size: small !important;
+}
+
+.property-age {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+
+    .MuiButtonBase-root {
+        font-size: 7px !important;
+        border-color: #dddcdc;
+    }
+}
+
+.photo-btns {
+    display: flex !important;
+    gap: 7px !important;
+    margin-top: 7px;
+    margin-left: 8px !important;
+
+    .MuiButtonBase-root {
+        text-transform: none !important;
+        background-color: #e4e3e3;
+        width: 10rem;
+        height: 2rem;
+        color: black;
+    }
+}
+
+.bathroom {
+    display: flex !important;
+    flex-direction: row !important;
+
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.bath {
+    margin-top: 4px !important;
+}
+
+.chk-prop {
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.floor-btns {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    .MuiButtonBase-root {
+        width: 6rem !important;
+        text-transform: none;
+        display: flex !important;
+        text-align: center !important;
+        height: 2rem;
+        min-width: 100px !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+        background-color: #dddcdc;
+        color: black;
+    }
+}
+
+.reset {
+    font-size: 12px !important;
+    text-transform: none !important;
+    margin-left: 16rem !important;
+}
+
+/* RIGHT SIDE - PRESERVED */
+
+.mainPage {
+    background-color: #dddcdc !important;
+}
+
+.place-top {
+    display: flex !important;
+    gap: 12rem;
+    align-items: center !important;
+    margin-top: 2rem;
+    margin: 12px;
+
+    .MuiInputBase-root {
+        font-size: 12px;
+        width: 10rem !important;
+        height: 3rem;
+        gap: 2px;
+    }
+}
+
+.sort {
+    display: flex !important;
+    align-items: center;
+    gap: 2rem !important;
+}
+
+.top-palace-text {
+    margin-left: 12px !important;
+}
+
+.top-main {
+    background-color: white !important;
+    margin-left: 12px;
+    padding: 1rem !important;
+    padding-bottom: 1rem;
+}
+
+.independed {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.scound-top {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 1rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    width: 43.3rem;
+    padding: 0.5rem;
+    padding-left: 20px;
+    background-color: #eeeaea !important;
+    border: 1px solid #cdcaca !important;
+}
+
+.rupe {
+    border: 1px solid black !important;
+    border-radius: 50%;
+    background-color: #e4e3e3 !important;
+    padding: 2px;
+}
+
+.btn-places {
+    display: flex !important;
+    background-color: white !important;
+    padding: 1rem 0;
+    width: 40.9rem;
+    padding: 0 2rem !important;
+    border: 1px solid #d1cece !important;
+    margin-left: 18px;
+    font-size: 12px !important;
+
+    .MuiButtonBase-root {
+        font-size: 12px !important;
+        width: 7rem !important;
+        height: 4rem;
+        border-radius: 0 !important;
+        text-transform: none;
+    }
+}
+
+/* PROPERTY CARDS - PRESERVED */
+
+.icons-text {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr);
+    width: 20rem;
+    gap: 20px;
+    margin-left: 2rem !important;
+    background-color: white !important;
+    border: 0.1px solid black;
+    padding: 12px;
+}
+
+.place-text {
+    display: flex !important;
+}
+
+.info-box {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    margin-left: 1rem !important;
+}
+
+.info-text {
+    .MuiTypography-root {
+        font-size: 12px !important;
+    }
+}
+
+.info-value {
+    font-size: 6px !important;
+    color: rgb(181, 180, 180) !important;
+}
+
+.houses-img {
+    margin-left: 12px;
+    width: 20rem !important;
+    height: 10rem;
+    z-index: 10 !important;
+    object-fit: cover !important;
+    border-radius: 12px !important;
+}
+
+.place-box {
+    padding-top: 1rem;
+    background-color: white;
+    display: flex !important;
+    margin-left: 1.1rem;
+    width: 45rem;
+    padding-bottom: 1rem !important;
+}
+
+.whole-info {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    .MuiButtonBase-root {
+        margin-left: 2rem;
+        text-transform: none;
+        width: 19rem !important;
+    }
+}
+
+.details {
+    margin-top: 1rem !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 1rem;
+}
+
+.right-side-scroll {
+    width: 100%;
+    overflow: visible !important;
+}
+

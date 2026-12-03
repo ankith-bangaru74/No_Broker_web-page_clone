@@ -1,0 +1,56 @@
+.nav-logo {
+    width: 10rem !important;
+    height: auto !important;
+    margin-top: 5px
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding-left: 10px !important ;
+    padding-right: 20px !important;
+}
+
+.nav-link{
+    display: flex;
+    gap: 12px !important;
+     font-size: 12px ;
+     
+    .MuiButtonBase-root{
+        width: auto !important;
+        font-size: 11px !important;
+        padding: 4px 7px !important;
+         text-transform: none !important;
+       
+    }
+   
+}
+.tution-logo{
+    display: flex !important;
+    gap: 8px !important;
+    font-size: 5px !important;
+    border-color: lightgray !important;
+    color: black !important;
+}
+   
+
+.menu-logo{
+    display: flex !important;
+    gap: 8px !important;
+    font-size: 5px !important;
+    border: none !important;
+    color: black !important;
+}
+
+.signup-logo{
+    border: none !important;
+    color: black !important;
+}
+.login-logo{
+     border: none !important;
+    color: black !important;
+}
+.chip-packer{
+  background-color:  #FFE5B4;
+}

@@ -1,0 +1,177 @@
+.home-page{
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+}
+.title-home{
+    width: 42rem;
+    color: rgb(158, 158, 158) !important;
+    margin: 12px !important;
+}
+.property-logo{
+    display: flex;
+    background-color: rgb(248, 229, 205) !important;
+    height: 2rem !important;
+    padding: 12px 4px !important;
+    .MuiButtonBase-root{
+        font-size: 12px !important;
+        color: black !important;
+        gap: 2px !important ;
+    }
+}
+.search-box{
+    display: flex !important;
+    width: 60rem !important;
+    .MuiButtonBase-root{
+      padding: 12px 40px !important;  
+  
+    }
+}
+.tab-main{
+    padding-top: 20px;
+    
+}
+.search-main{
+    width: 45rem !important;
+    font-size: 12px !important;
+
+}
+.auto-text{
+   
+    .MuiButtonBase-root{
+        
+ font-size: 10px !important;
+    }
+}
+.all-tab{
+border: 1px solid lightgray !important; 
+}
+.buy-radio{
+    display: flex !important;
+    flex-direction: row !important;
+   gap: 20px !important;
+   
+}
+
+.radio-buy {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 20px !important;
+}
+.bhk-text{
+    gap: 20px !important;
+  
+  
+   font-size: 12px !important;
+   
+}
+.radio-box{
+    margin: 12px !important;
+    gap: 20px !important;
+      .MuiInputBase-root{
+        width: 10rem;
+ margin: 2px  10px !important;
+    }
+}
+.rent-radio{
+    display: flex !important ;
+    flex-direction: row !important;
+    gap: 20px !important;
+     font-size: 12px !important;
+}
+
+.rent{
+    width: 60rem !important;
+    display: flex !important;
+  
+     font-size: 12px !important;
+}
+.rent-radios{
+    font-size: 12px !important;
+    gap: 20px !important;
+    display: flex;
+    .MuiInputBase-root{
+   width: 10rem;
+   height: 30px;
+   gap: 20px !important;
+    font-size: 12px !important;
+   margin-top: 7px;
+    }
+    
+}
+.flat-radio{
+    display: flex !important;
+}
+.commercial-radio{
+    display: flex !important;
+flex-direction: row !important;
+width: 60rem !important;
+border: 1px lightgray !important;
+}
+.radio-comm{
+   font-size: 12px !important;
+     width: 11rem !important;
+     margin: 12px;
+    height: 2rem !important;
+       
+    
+}
+
+.endline{
+    margin-top: 3rem !important;
+}
+.property-btn{
+    margin-top: 1rem !important;
+    initial-letter: none;
+    text-transform: none !important;
+}
+.middle-ad{
+ width: 78rem;
+ padding: 16px 0 !important; 
+ text-align: center !important;
+ justify-content: center !important;
+ background-color: #384d6c ;
+ color: white;
+ display: flex !important;
+margin-top: 2rem !important ;
+ gap: 12px;
+}
+
+.check-btn{
+    color: rgb(26, 26, 26) !important;
+    background-color: white !important;
+    height: 30px !important;
+    width: 8rem !important;
+    font-size: 12px !important;
+    text-transform: none !important;
+    
+}
+.projext-img {
+    width: 11rem !important;
+    height: 11rem !important;
+    object-fit: cover !important;
+}
+
+.card-projects {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 12px !important;
+    justify-content: center !important;
+
+    .MuiTypography-root {
+        font-size: 15px !important;
+    }
+
+    .MuiButtonBase-root {
+        margin-left: 3rem !important;
+    }
+}
+
+.whole-project {
+
+}
+
